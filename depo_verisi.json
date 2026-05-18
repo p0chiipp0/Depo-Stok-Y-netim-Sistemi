@@ -1,0 +1,276 @@
+{
+  "urun_id_sayaci": 20,
+  "siparis_id_sayaci": 10,
+  "kategori_id_sayaci": 5,
+  "tedarikci_id_sayaci": 3,
+  "kategori_esikler": {
+    "4": 50,
+    "1": 100,
+    "2": 120,
+    "3": 100
+  },
+  "kategoriler": [
+    {
+      "kategori_id": 1,
+      "ad": "Elektronik",
+      "aciklama": ""
+    },
+    {
+      "kategori_id": 2,
+      "ad": "Giyim",
+      "aciklama": ""
+    },
+    {
+      "kategori_id": 3,
+      "ad": "Gida",
+      "aciklama": ""
+    },
+    {
+      "kategori_id": 4,
+      "ad": "Mobilya",
+      "aciklama": ""
+    }
+  ],
+  "tedarikciler": [
+    {
+      "tedarikci_id": 1,
+      "ad": "TechHub A.S.",
+      "telefon": "0212 555 00 01",
+      "aktif": true
+    },
+    {
+      "tedarikci_id": 2,
+      "ad": "ModaLojistik",
+      "telefon": "0216 444 22 33",
+      "aktif": true
+    }
+  ],
+  "urunler": [
+    {
+      "urun_id": 1,
+      "ad": "Laptop 15",
+      "stok": 40,
+      "fiyat": 24999.0,
+      "kategori_id": 1,
+      "tedarikci_id": 1
+    },
+    {
+      "urun_id": 2,
+      "ad": "Mekanik Klavye",
+      "stok": 40,
+      "fiyat": 1299.0,
+      "kategori_id": 1,
+      "tedarikci_id": 1
+    },
+    {
+      "urun_id": 3,
+      "ad": "USB-C Hub",
+      "stok": 3,
+      "fiyat": 649.0,
+      "kategori_id": 1,
+      "tedarikci_id": 1
+    },
+    {
+      "urun_id": 4,
+      "ad": "Spor Ayakkabi",
+      "stok": 12,
+      "fiyat": 899.0,
+      "kategori_id": 2,
+      "tedarikci_id": 2
+    },
+    {
+      "urun_id": 5,
+      "ad": "Kapusonlu Sweat",
+      "stok": 0,
+      "fiyat": 549.0,
+      "kategori_id": 2,
+      "tedarikci_id": 2
+    },
+    {
+      "urun_id": 6,
+      "ad": "Zeytinyagi 5L",
+      "stok": 67,
+      "fiyat": 320.0,
+      "kategori_id": 3,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 7,
+      "ad": "Akıllı Saat",
+      "stok": 259,
+      "fiyat": 12500.0,
+      "kategori_id": 1,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 8,
+      "ad": "Kulaklık",
+      "stok": 90,
+      "fiyat": 12599.0,
+      "kategori_id": 1,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 9,
+      "ad": "Akıllı Telefon",
+      "stok": 500,
+      "fiyat": 95000.0,
+      "kategori_id": 1,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 10,
+      "ad": "Dizüstü Bilgisayar",
+      "stok": 50,
+      "fiyat": 32000.0,
+      "kategori_id": 1,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 11,
+      "ad": "Bluetooth Hoparlör",
+      "stok": 35,
+      "fiyat": 2200.0,
+      "kategori_id": 1,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 12,
+      "ad": "Pamuklu Tişört",
+      "stok": 300,
+      "fiyat": 450.0,
+      "kategori_id": 2,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 13,
+      "ad": "Kot Pantolon",
+      "stok": 20,
+      "fiyat": 1200.0,
+      "kategori_id": 2,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 14,
+      "ad": "Mont",
+      "stok": 70,
+      "fiyat": 3800.0,
+      "kategori_id": 2,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 15,
+      "ad": "Deri Kemer",
+      "stok": 90,
+      "fiyat": 600.0,
+      "kategori_id": 2,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 16,
+      "ad": "Çalışma Masası",
+      "stok": 50,
+      "fiyat": 2400.0,
+      "kategori_id": 4,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 17,
+      "ad": "Ofis Koltuğu",
+      "stok": 0,
+      "fiyat": 4200.0,
+      "kategori_id": 4,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 18,
+      "ad": "Yemek Masası",
+      "stok": 20,
+      "fiyat": 7500.0,
+      "kategori_id": 4,
+      "tedarikci_id": null
+    },
+    {
+      "urun_id": 19,
+      "ad": "Zigon Sehpa Takımı",
+      "stok": 35,
+      "fiyat": 9500.0,
+      "kategori_id": 4,
+      "tedarikci_id": null
+    }
+  ],
+  "siparisler": [
+    {
+      "siparis_id": 1,
+      "urun_id": 7,
+      "adet": 10,
+      "tarih": "2026-05-10",
+      "durum": "Beklemede",
+      "kullanici": ""
+    },
+    {
+      "siparis_id": 2,
+      "urun_id": 8,
+      "adet": 20,
+      "tarih": "2026-05-13",
+      "durum": "İptal",
+      "kullanici": ""
+    },
+    {
+      "siparis_id": 3,
+      "urun_id": 4,
+      "adet": 10,
+      "tarih": "2026-05-13",
+      "durum": "Onaylandı",
+      "kullanici": ""
+    },
+    {
+      "siparis_id": 4,
+      "urun_id": 8,
+      "adet": 5,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": ""
+    },
+    {
+      "siparis_id": 5,
+      "urun_id": 1,
+      "adet": 1,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": ""
+    },
+    {
+      "siparis_id": 6,
+      "urun_id": 7,
+      "adet": 1,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": "hira"
+    },
+    {
+      "siparis_id": 7,
+      "urun_id": 8,
+      "adet": 5,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": "berçin"
+    },
+    {
+      "siparis_id": 8,
+      "urun_id": 2,
+      "adet": 5,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": "emine"
+    },
+    {
+      "siparis_id": 9,
+      "urun_id": 12,
+      "adet": 100,
+      "tarih": "2026-05-14",
+      "durum": "Onaylandı",
+      "kullanici": "emine"
+    }
+  ]
+}
